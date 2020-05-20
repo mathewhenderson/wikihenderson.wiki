@@ -4,4 +4,4 @@
 3. Add scores
 4. Scoring, do you want to continue?
 
-[Classic Skee Ball Arcade Game Play](https://www.youtube.com/watch?v=EpOxfhkhcAs)
+[Classic Skee Ball Arcade Game Play](https://www.youtube.com/watch?v=EpOxfhkhcAs) (1:38)
